@@ -1,10 +1,10 @@
 <h1 align="center">👋 Hi, I'm Luis Rodríguez</h1>
-<h3 align="center">Self-taught Developer | Passionate about Continuous Learning</h3>
-<h3 align="center">Desarrollador Autodidacta | Apasionado por el Aprendizaje Continuo</h3>
+<h3 align="center">Self-taught Developer | Motivated about Continuous Learning</h3>
+<h3 align="center">Desarrollador Autodidacta | Motivado por el Aprendizaje Continuo</h3>
 
 <p align="center">
-  🚀 Building modern web pages, clean CRUDs and secure, scalable APIs<br>
-  🚀 Creando páginas web modernas, CRUDs limpios y APIs seguras y escalables
+  🚀 Learning to create modern web pages, clean CRUDs, and secure, scalable APIs<br>
+  🚀 Aprendiendo en la creacion de Páginas Web Modernas, CRUDs Limpios, APIs seguras y escalables
 </p>
 
 <p align="center">
