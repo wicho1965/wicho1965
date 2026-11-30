@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  💻 Backend Developer · 📊 Data · 🧠 Lifelong Learner
+  💻 Front and Backend Developer · 📊 Data Analyst · 🧠 Lifelong Learner
 </p>
 
 ---
@@ -64,7 +64,6 @@ Mi meta es ser un **desarrollador autodidacta muy motivado y constante**, enfoca
 ![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
 
 ### AI Tools / Herramientas de IA
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
